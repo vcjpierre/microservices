@@ -21,7 +21,7 @@
     "body-parser": "~2.4.0",
     "cors": "~2.8.5",
     "date-fns": "~2.8.1",
-    "express": "~4.19.2",
+    "express": "~4.22.0",
     "mysql2": "~3.23.1",
     "sequelize": "~6.37.8",
     "sequelize-cli": "~5.5.1",
